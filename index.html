@@ -575,10 +575,10 @@
             if (radio.value === "rand1to10") {
               const r = 1 + Math.floor(Math.random() * 10);
               state.lastGeneratedRandom = r;
-              hintEl.textContent = `已生成随机数：${r}，点击"确认并进入下一轮"继续`;
+             
             } else {
               state.lastGeneratedRandom = null;
-              hintEl.textContent = `选择了固定收益，点击"确认并进入下一轮"继续`;
+              
             }
           });
 
@@ -846,3 +846,5 @@
     </script>
   </body>
 </html>
+
+
